@@ -1,7 +1,13 @@
-p{
-    background-color: darkcyan;
+h1{
+    
     color:  blue;
     text-align: left;
+        
     
-    
+}
+.pokemon {
+    background-color: lightblue;
+}
+.japanpoke{
+    background-color: red;
 }
