@@ -11,3 +11,9 @@ h1{
 .japanpoke{
     background-color: red;
 }
+a:link{
+    color: pink
+}
+a:visited {
+    color: #0b125b
+}
