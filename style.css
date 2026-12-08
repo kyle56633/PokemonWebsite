@@ -1,19 +1,30 @@
 h1{
     
-    color:  blue;
+    color:  #0000ff;
     text-align: left;
         
     
 }
 .pokemon {
-    background-color: lightblue;
+    background-color: #2f819b;
+    width: 120px;
+    height: 20px;
+    padding:5px;
 }
-.japanpoke{
-    background-color: red;
+.pokemonplayers{
+    background-color: #ff0000;
+    width: 120px;
+    height: 20px;
+    padding: 5px;
+    
+    border-width:5px;
+    border-style: solid;
+    border-color:deepskyblue;
+    border-radius: 11px;
 }
 a:link{
-    color: pink
+    color: #ffc0cb;
 }
 a:visited {
-    color: #0b125b
+    color: #0b125b;
 }
